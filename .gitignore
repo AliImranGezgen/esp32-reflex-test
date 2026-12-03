@@ -1,0 +1,79 @@
+# macOS / Windows system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+Thumbs.db
+Desktop.ini
+
+# .NET / C# / Avalonia build outputs
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+[Pp]ublish/
+[Tt]est[Rr]esults/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+*.nupkg
+*.snupkg
+
+# IDE and local tooling
+.vs/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Arduino / ESP32 generated files
+[Bb]uild/
+.pio/
+*.elf
+*.hex
+*.bin
+*.map
+*.o
+*.a
+*.d
+*.uf2
+*.ino.cpp
+sdkconfig.old
+
+# CAD and slicer temporary / backup files
+*.scad~
+*.FCStd1
+*.FCStd.*
+*.3mf.bak
+*.stl.bak
+*.gcode
+*.gcode.3mf
+# Keep original .scad, .stl, .step, .3mf and .ino files tracked.
+
+# Local runtime data / participant records
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+~$*
+*.log
+*.tmp
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets.json
